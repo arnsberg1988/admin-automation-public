@@ -57,6 +57,18 @@
   The optional release input publishes the EXE and its SHA-256 checksum from the default branch. The current binary is unsigned.
 </p>
 
+<h2 align="center">Code signing policy</h2>
+
+<p align="center">
+  Admin Automation is applying for free code signing provided by <a href="https://signpath.io/">SignPath.io</a>, with a certificate from the <a href="https://signpath.org/">SignPath Foundation</a>.
+  The current release is unsigned.
+</p>
+
+<p align="center">
+  <a href="https://github.com/arnsberg1988">Eugen Beidel</a> maintains the source repository and reviews contributions.
+  The maintainer will approve each signing request for a public release.
+</p>
+
 <p align="center">
   The app contacts Microsoft for the Windows release catalog and ISO files when <strong>Windows ISO</strong> or <strong>Windows Upgrade</strong> is used.
   It has no application analytics or telemetry service of its own.
