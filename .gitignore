@@ -1,0 +1,11 @@
+*.exe
+*.lnk
+*.iso
+*.iso.part
+*.zip
+*.pfx
+*.snk
+*.user
+artifacts/
+bin/
+obj/
