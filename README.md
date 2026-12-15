@@ -1,18 +1,26 @@
-# Admin Automation
+# Admin Automation for Windows 11
 
-Portable Windows 11 utility for preparing official installation media and starting an in-place upgrade. The interface opens in English and can be switched to German.
+Admin Automation is a portable Windows 11 ISO downloader and upgrade tool. Download and verify an official ISO from Microsoft, then start an in-place upgrade from the same app.
 
-Download `AdminAutomation.exe` from [Releases](../../releases/latest) and run it. Windows asks for administrator approval. No installation is required.
+### [⬇ Download AdminAutomation.exe](https://github.com/arnsberg1988/admin-automation-public/releases/latest/download/AdminAutomation.exe)
 
-## Windows ISO
+**Windows 11 · x64 and ARM64 · Portable EXE · English and German**
 
-Checks the installed Windows build and looks up the current Windows 11 ISO from Microsoft for the system's installation language and architecture. Downloads the ISO when a newer build is available, verifies it against Microsoft's SHA-256 checksum, and saves it in a versioned folder on `C:\`.
+The link downloads the latest EXE directly. Run it and approve the Windows administrator prompt. No installation is required. The interface opens in English and can be switched to German with **DE**. [Release notes and SHA-256 checksum](https://github.com/arnsberg1988/admin-automation-public/releases/latest)
 
-If Microsoft does not return a download link to the app, open the official download page from the dialog and paste the Microsoft link or import the ISO you downloaded. Right-click **Windows ISO** to delete the saved image. Eject a mounted image in File Explorer before removing it.
+![Admin Automation for Windows 11 with Windows ISO and Windows Upgrade buttons](docs/admin-automation-windows.png)
 
-## Windows Upgrade
+## Download and verify a Windows 11 ISO
 
-Checks the saved ISO again, mounts it as a virtual DVD, and starts Microsoft's Windows Setup after confirmation. The upgrade uses Windows Setup's standard compatibility checks and requests keeping apps and data. Setup stops if it cannot perform that upgrade. Windows may restart during the upgrade.
+**Windows ISO** checks the installed build and looks up the current image from Microsoft for your Windows installation language and architecture. When a newer build is available, it downloads the ISO, displays progress, verifies the file against Microsoft's SHA-256 checksum, and saves it in a versioned folder on `C:\`.
+
+If Microsoft does not return a download link, use the app's dialog to open Microsoft's download page and paste the official link or import the downloaded ISO. To remove an image later, right-click **Windows ISO** and select **Delete ISO**. Eject any mounted image in File Explorer first.
+
+## Start a Windows 11 in-place upgrade
+
+**Windows Upgrade** verifies the saved ISO again and mounts it as a virtual DVD. After you confirm, the app opens Microsoft's Windows Setup in upgrade mode, which requests keeping apps and files. Windows Setup runs its standard compatibility checks and stops if that upgrade option is unavailable. Windows may restart during the upgrade.
+
+![Windows Upgrade confirmation showing the saved ISO and the Start Setup button](docs/admin-automation-upgrade.png)
 
 ## Build from source
 
@@ -22,7 +30,7 @@ Run on Windows in PowerShell. The build uses the Windows .NET Framework compiler
 .\Build.ps1
 ```
 
-In GitHub, use **Actions → Build Windows → Run workflow** to build the portable EXE. The optional release input publishes the EXE and its SHA-256 checksum from the default branch. The current releases are unsigned.
+In GitHub, use **Actions → Build Windows → Run workflow** to build the portable EXE. The optional release input publishes the EXE and its SHA-256 checksum from the default branch. The current binary is unsigned.
 
 The app contacts Microsoft for the Windows release catalog and ISO files when **Windows ISO** or **Windows Upgrade** is used. It has no application analytics or telemetry service of its own.
 
