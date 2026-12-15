@@ -1,7 +1,7 @@
-<h1 align="center">Admin Automation for Windows 11</h1>
+<h1 align="center">Admin Automation</h1>
 
 <p align="center">
-  A portable Windows 11 ISO downloader and upgrade tool.<br>
+  <strong>Portable Windows 11 ISO downloader and upgrade tool</strong><br>
   Get an official ISO from Microsoft, verify it, and start an in-place upgrade.
 </p>
 
